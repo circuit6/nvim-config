@@ -59,9 +59,10 @@ function M.finish_todo_item()
                         end
                     end
                 end
-                table.insert(buffer_lines, insert_pos + 1, date_header)
-                table.insert(buffer_lines, insert_pos + 2, "")
-                table.insert(buffer_lines, insert_pos + 3, completed_task_line_for_log)
+                table.insert(buffer_lines, insert_pos + 1, "") -- Add linebreak before the new date section
+                table.insert(buffer_lines, insert_pos + 2, date_header)
+                table.insert(buffer_lines, insert_pos + 3, "")
+                table.insert(buffer_lines, insert_pos + 4, completed_task_line_for_log)
             else
                 -- Append under existing today's section
                 local insert_pos = date_section_line_num + 1
@@ -120,10 +121,11 @@ function M.finish_todo_item()
             end
         end
 
-        -- Insert header, empty line, and the task
-        table.insert(buffer_lines, insert_pos + 1, date_header)
-        table.insert(buffer_lines, insert_pos + 2, "") -- Add an empty line for spacing
-        table.insert(buffer_lines, insert_pos + 3, completed_task_line)
+        -- Insert empty line before header, then header, then empty line, then the task
+        table.insert(buffer_lines, insert_pos + 1, "") -- Add linebreak before the new date section
+        table.insert(buffer_lines, insert_pos + 2, date_header)
+        table.insert(buffer_lines, insert_pos + 3, "") -- Add an empty line for spacing
+        table.insert(buffer_lines, insert_pos + 4, completed_task_line)
     else
         -- Date section exists, insert the task below it
         local insert_pos = date_section_line_num + 1 -- Start searching from here (after the date header)
