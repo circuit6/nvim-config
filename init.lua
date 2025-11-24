@@ -263,30 +263,30 @@ vim.cmd('autocmd BufWritePre *.py lua vim.lsp.buf.format({ async = true })')
 -- Add 'desc' for better readability with :map (Neovim 0.7+)
 
 -- Remap 'j' (your desired 'h' - left)
-vim.api.nvim_set_keymap('n', 'j', 'h', { noremap = true, silent = true, desc = "Move Left" })
+-- vim.api.nvim_set_keymap('n', 'j', 'h', { noremap = true, silent = true, desc = "Move Left" })
 
 -- Remap 'k' (your desired 'j' - down)
-vim.api.nvim_set_keymap('n', 'k', 'j', { noremap = true, silent = true, desc = "Move Down" })
+-- vim.api.nvim_set_keymap('n', 'k', 'j', { noremap = true, silent = true, desc = "Move Down" })
 
 -- Remap 'l' (your desired 'k' - up)
-vim.api.nvim_set_keymap('n', 'l', 'k', { noremap = true, silent = true, desc = "Move Up" })
+-- vim.api.nvim_set_keymap('n', 'l', 'k', { noremap = true, silent = true, desc = "Move Up" })
 
 -- Remap 'ö' (your desired 'l' - right)
 -- IMPORTANT: This uses the lowercase 'ö' character.
-vim.api.nvim_set_keymap('n', 'ö', 'l', { noremap = true, silent = true, desc = "Move Right" })
+-- vim.api.nvim_set_keymap('n', 'ö', 'l', { noremap = true, silent = true, desc = "Move Right" })
 
 
 -- Visual mode mappings (for consistency when selecting text)
-vim.api.nvim_set_keymap('v', 'j', 'h', { noremap = true, silent = true, desc = "Move Left (Visual)" })
-vim.api.nvim_set_keymap('v', 'k', 'j', { noremap = true, silent = true, desc = "Move Down (Visual)" })
-vim.api.nvim_set_keymap('v', 'l', 'k', { noremap = true, silent = true, desc = "Move Up (Visual)" })
-vim.api.nvim_set_keymap('v', 'ö', 'l', { noremap = true, silent = true, desc = "Move Right (Visual)" })
+-- vim.api.nvim_set_keymap('v', 'j', 'h', { noremap = true, silent = true, desc = "Move Left (Visual)" })
+-- vim.api.nvim_set_keymap('v', 'k', 'j', { noremap = true, silent = true, desc = "Move Down (Visual)" })
+-- vim.api.nvim_set_keymap('v', 'l', 'k', { noremap = true, silent = true, desc = "Move Up (Visual)" })
+-- vim.api.nvim_set_keymap('v', 'ö', 'l', { noremap = true, silent = true, desc = "Move Right (Visual)" })
 
 -- Operator-pending mode mappings (for consistency with commands like 'dw', 'yj', etc.)
-vim.api.nvim_set_keymap('o', 'j', 'h', { noremap = true, silent = true, desc = "Move Left (Operator)" })
-vim.api.nvim_set_keymap('o', 'k', 'j', { noremap = true, silent = true, desc = "Move Down (Operator)" })
-vim.api.nvim_set_keymap('o', 'l', 'k', { noremap = true, silent = true, desc = "Move Up (Operator)" })
-vim.api.nvim_set_keymap('o', 'ö', 'l', { noremap = true, silent = true, desc = "Move Right (Operator)" })
+-- vim.api.nvim_set_keymap('o', 'j', 'h', { noremap = true, silent = true, desc = "Move Left (Operator)" })
+-- vim.api.nvim_set_keymap('o', 'k', 'j', { noremap = true, silent = true, desc = "Move Down (Operator)" })
+-- vim.api.nvim_set_keymap('o', 'l', 'k', { noremap = true, silent = true, desc = "Move Up (Operator)" })
+-- vim.api.nvim_set_keymap('o', 'ö', 'l', { noremap = true, silent = true, desc = "Move Right (Operator)" })
 
 -- Insert mode Mappings
 vim.api.nvim_set_keymap('i', 'jj', '<Esc>', { noremap = true, silent = true, desc = "Exit Insert Mode with jj" })
